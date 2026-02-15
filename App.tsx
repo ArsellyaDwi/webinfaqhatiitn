@@ -68,7 +68,7 @@ const App: React.FC = () => {
     {
       id: 'ACT01',
       title: 'Pembagian Takjil Perdana',
-      imageUrl: 'https://images.unsplash.com/photo-1590076214667-c0f3c7e924ca?auto=format&fit=crop&q=80&w=800',
+      imageUrl: 'https://www.itn.ac.id/wp-content/uploads/2020/11/Megah-dan-indah-Monumental-Gate-Kampus-2-ITN-Malang.jpeg',
       date: '10 Maret 2026',
       description: 'Alhamdulillah, hari ini tim HATI HMIF ITN Malang telah melaksanakan pembagian takjil perdana sebanyak 50 paket kepada mahasiswa di depan gerbang Kampus 2.'
     }
